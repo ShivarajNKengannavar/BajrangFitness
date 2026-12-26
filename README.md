@@ -4,7 +4,7 @@ The website and member app of Bajrang Fitness, a gym in Avathi, Devanahalli.
 
 **[Open the demo](https://shivarajnkengannavar.github.io/BajrangFitness/)** · [Live site](https://bajrang-fitness-frontend.onrender.com) · [Source code](https://gitlab.com/shivarajnkengannavar/bajrang-fitness)
 
-[![The opening scene: a gada standing in the rising sun behind the name Bajrang](assets/images/share.jpg)](https://shivarajnkengannavar.github.io/BajrangFitness/)
+[![The opening scene: a barbell under the name Bajrang, lit from behind on a concrete wall](assets/images/share.jpg)](https://shivarajnkengannavar.github.io/BajrangFitness/)
 
 - **Visitors** see a 3D opening film, hours, plans, the trainer and the map, and can ask for a call back.
 - **Members** check in once a day, keep a streak, and see their plan, attendance and weight.
